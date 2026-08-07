@@ -1,0 +1,63 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="A new website is currently under construction.">
+  <meta name="theme-color" content="#08111f">
+  <title>Coming Soon</title>
+  <link rel="icon" href="favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <div class="noise" aria-hidden="true"></div>
+  <div class="orb orb-one" aria-hidden="true"></div>
+  <div class="orb orb-two" aria-hidden="true"></div>
+
+  <main class="shell">
+    <nav class="nav" aria-label="Main navigation">
+      <a class="brand" href="/" aria-label="Home">
+        <span class="brand-mark" aria-hidden="true">◆</span>
+        <span>BitUp</span>
+      </a>
+      <a class="contact-link" href="mailto:research@bitup.ca">Contact</a>
+    </nav>
+
+    <section class="hero">
+      <div class="status"><span></span> Work in progress</div>
+      <p class="eyebrow">A new digital experience is taking shape</p>
+      <h1>Something remarkable<br><em>is under construction.</em></h1>
+      <p class="lead">
+        We are building a thoughtful new website. Check back soon for the official launch.
+      </p>
+
+      <div class="actions">
+        <a class="button primary" href="mailto:research@bitup.ca">Get in touch</a>
+        <a class="button secondary" href="#progress">See progress</a>
+      </div>
+
+      <div class="progress-card" id="progress">
+        <div class="progress-copy">
+          <span>Launch preparation</span>
+          <strong>In progress</strong>
+        </div>
+        <div class="progress-track" role="progressbar" aria-label="Website launch progress" aria-valuemin="0" aria-valuemax="100" aria-valuenow="68">
+          <div class="progress-fill"></div>
+        </div>
+        <div class="milestones" aria-hidden="true">
+          <span>Concept</span><span>Design</span><span>Build</span><span>Launch</span>
+        </div>
+      </div>
+    </section>
+
+    <footer>
+      <span>© <span id="year"></span> BitUp</span>
+      <span>Built with care.</span>
+    </footer>
+  </main>
+
+  <script>
+    document.getElementById('year').textContent = new Date().getFullYear();
+  </script>
+</body>
+</html>
